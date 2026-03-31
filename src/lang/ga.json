@@ -1576,5 +1576,19 @@
     "fluxerUseMessageTemplate": "Úsáid teimpléad teachtaireachta saincheaptha",
     "fluxerUseMessageTemplateDescription": "Má tá sé cumasaithe, seolfar an teachtaireacht ag baint úsáide as teimpléad saincheaptha (LiquidJS). Fág bán é chun an fhormáid réamhshocraithe Uptime Kuma a úsáid.",
     "Fluxer Webhook URL": "URL Gréasáin Fluxer",
-    "wayToGetFluxerURL": "Is féidir leat é seo a fháil trí dhul chuig socruithe an chainéil sprice > Webhooks > Cruthaigh Webhook > Cóipeáil URL Webhook."
+    "wayToGetFluxerURL": "Is féidir leat é seo a fháil trí dhul chuig socruithe an chainéil sprice > Webhooks > Cruthaigh Webhook > Cóipeáil URL Webhook.",
+    "wayToGetMaxToken": "Is féidir leat comhartha bot MAX agus sonraí eile a fháil ó {0}.",
+    "maxMessenger": "Teachtaire MAX",
+    "maxApiUrlDescription": "URL API bunúsach do theachtaire MAX. Réamhshocrú: https://platform-api.max.ru",
+    "wayToGetMaxChatID": "Sonraigh an t-aitheantóir comhrá i MAX inar cheart teachtaireachtaí a sheachadadh.",
+    "maxUseTemplate": "Úsáid teimpléad teachtaireachta saincheaptha",
+    "maxUseTemplateDescription": "Má tá sé cumasaithe, seolfar an teachtaireacht ag baint úsáide as teimpléad saincheaptha.",
+    "maxTemplateFormatDescription": "Tacaíonn MAX messenger le téacs simplí, Markdown agus formáidiú HTML.",
+    "API Version": "Leagan API",
+    "Peer ID": "Aitheantas Piaraí",
+    "vkApiVersionDescription": "Leagan API VK a úsáidtear le haghaidh iarratais. Fág an réamhshocrú mura bhfuil leagan eile de VK API ag teastáil uait go sonrach ar mhaithe le comhoiriúnacht.",
+    "vkDontParseLinks": "Díchumasaigh blúiríní nasc",
+    "vkDontParseLinksDescription": "Mura bhfuil sé cumasaithe, ní ghinfidh VK réamhamhairc/sleachta nasc.",
+    "vkPeerIdDescription": "Cuir isteach an VK peer_id sprice. Seoltar an luach seo chuig an API mar atá.",
+    "oracledbConnectionString": "Bunachar Sonraí Oracle: {connectionString}"
 }
