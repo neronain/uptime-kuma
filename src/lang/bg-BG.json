@@ -1630,5 +1630,21 @@
     "maxUseTemplate": "Използвай персонализиран шаблон за съобщение",
     "maxUseTemplateDescription": "Ако е активирано, съобщението ще бъде изпратено с персонализиран шаблон.",
     "maxTemplateFormatDescription": "MAX messenger поддържа форматиране на обикновен текст, Markdown и HTML.",
-    "oracledbConnectionString": "Oracle база данни: {connectionString}"
+    "oracledbConnectionString": "Oracle база данни: {connectionString}",
+    "telnyxApiKeyHelptext": "Вашият Telnyx V2 API ключ от Telnyx Portal под API Keys",
+    "telnyxApiKey": "API ключ (V2)",
+    "telnyxPhoneNumber": "От номер",
+    "telnyxPhoneNumberHelptext": "Вашият телефонен номер в Telnyx, от който да изпращате (трябва да е регистриран във вашия Telnyx акаунт, например +15551234567)",
+    "telnyxToNumber": "До номер",
+    "telnyxToNumberHelptext": "Телефонният номер на получателя за SMS известия (напр. +15559876543)",
+    "telnyxMessagingProfileId": "ID на профил за съобщения (по избор)",
+    "API Version": "API Версия",
+    "vkDontParseLinks": "Деактивиране на линк снипети",
+    "Peer ID": "Пиър ID",
+    "vkDontParseLinksDescription": "Ако е активирано, VK няма да генерира линк прегледи/снипети.",
+    "vkApiVersionDescription": "Версия на VK API, използвана за заявки. Оставете стойността по подразбиране, освен ако не се нуждаете конкретно от друга версия на VK API за съвместимост.",
+    "telnyxMessagingProfileIdHelptext": "По желание можете да свържете профил за съобщения Telnyx, за да контролирате настройките и функциите на подателя",
+    "vkPeerIdDescription": "Въведете целевия VK peer_id. Тази стойност се изпраща към API \"както е\".",
+    "evolutionCustomMessageTitle": "Персонализирано съобщение (по избор)",
+    "evolutionCustomMessageDesc": "Оставете празно, за да използвате съобщението по подразбиране."
 }
